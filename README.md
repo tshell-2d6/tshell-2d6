@@ -33,7 +33,7 @@ Here are some of the labs I've been working on as of late:
 
 ## <a name="-Website"></a>[Website](https://github.com/tshell-2d6/Website) *(In Progress)*
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) and [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
-## [Active-Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
+## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
