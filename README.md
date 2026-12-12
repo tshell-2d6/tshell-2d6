@@ -21,40 +21,16 @@ Here are some of the labs I've been working on as of late:
 </div>
 
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
-The lab is where everything happens. Where all the devices become intertwined with each other to become a set of networks. The layout of the lab is made up of the following devices: 
-
-- Modem
-- Router
-- Firewall
-
-VLAN 10
-- Switch 1
-- Windows Endpoint
-- Linux Endpoint (ParrotOS)
-- Raspberry Pi 5
-- ProxMox Hypervisor
-
-VLAN 20
-- Switch 2
-- PS4
-- PS5
-- Nintendo Switch
-
-This network is what I call my digital playground. It's where experiments can be performed, while also completing my routine office work. It's where I can be a businessman and a experimentalist.
+The lab is where everything happens. Where all the devices become intertwined with each other to become a set of networks. The layout of the lab is made up of a firewall behind Windows and Linux clients, with my entertainment center segmented on a different VLAN. This lab is what I call my digital playground. It's where experiments and tests can be performed, while also completing my routine office work. It's a safe place to break something, and learn how to fix it. All while being done within a controlled environment.
 
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
-While I have my main machines for everyday work, Virtual Machines (VMs) are a must to perform techniques and use tools within an isolated environment. Both the Windows and Parrot clients within the network have [VirtualBox](https://www.virtualbox.org/), a Type II Hypervisor, running with multiple VMs installed:
-
-- Kali & Ubuntu Linux for Hacking
-- Tracelabs and CSI Linux for OSINT
-- Windows 11 client for testing (Only on ParrotOS client)
-- RHEL for education
-- Windows Server 2022 for AD DS
+While I have my main machines for everyday work, Virtual Machines (VMs) are a must to perform techniques and use tools within an isolated environment. Both the Windows and Parrot clients within the network have [VirtualBox](https://www.virtualbox.org/), a Type II Hypervisor, running with multiple VMs installed, where I can practice hacking, OSINT, and professional tools like those used within a corporate environment.
 
 Apart from VirtualBox, within the network is a laptop running ProxMox VE, A Type I Hypervisor. This system is used for a similar purposes of the VirtualBox clients, but to run more containers for different services rather than full VMs. Along side the containers is another Windows 11 VM serving as a client to use within AD DS, and for OSINT practices within a separate, clean environment.   
 
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
-While the ParrotOS client is more of an educational testing machine it is running a service for the lab: A Wazuh Security Information and Event Management (SIEM) dashboard 
+While the ParrotOS client is more of an educational testing machine it is running a service for the lab: A Wazuh Security Information and Event Management (SIEM) dashboard, with a Suricata Intrusion Detection/Prevention System (IDS/IPS). This works with agents that are installed on my Windows and Raspberry Pi clients, and my Linux host. Wazuh allows me to see both network traffic and system traffic of what services are performed on all connected devices, and alert me if anything unusual occurs on one of the machines. SIEMs are a crucial part of cyber security as they allow admins to view, report, and document an incident or event when it happens, and explain the root cause of it all. While most cost $$$ to use, Wazuh is free and open-source.
+
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 
 <div align="center">
