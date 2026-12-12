@@ -5,7 +5,7 @@
 [![My Website](https://img.shields.io/badge/-My_Website-115C0B?style=for-the-badge&logo&logoColor=115C0B&labelColor=202020)](https://www.trishell.com/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=115C0B)](https://www.linkedin.com/in/tristanshelley/)
 [![Instagram](https://img.shields.io/badge/-Instagram-202020?style=for-the-badge&logo=instagram&logoColor=115C0B)](https://www.instagram.com/tshell_2d6/)
-* Note: My website is not up yet but will be soon please see my [Website](https://github.com/tshell-2d6/Website) project for any updates on the status.
+* Note: My website is not up yet but will be soon please see the [Website](https://github.com/tshell-2d6/Website) project for any updates on the status.
 </div>
 
 ## Who am I?
@@ -41,6 +41,7 @@ VLAN 20
 - Nintendo Switch
 
 This network is what I call my digital playground. It's where experiments can be performed, while also completing my routine office work. It's where I can be a businessman and a experimentalist.
+
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
 While I have my main machines for everyday work, Virtual Machines (VMs) are a must to perform techniques and use tools within an isolated environment. Both the Windows and Parrot clients within the network have [VirtualBox](https://www.virtualbox.org/), a Type II Hypervisor, running with multiple VMs installed:
 
@@ -51,7 +52,9 @@ While I have my main machines for everyday work, Virtual Machines (VMs) are a mu
 - Windows Server 2022 for AD DS
 
 Apart from VirtualBox, within the network is a laptop running ProxMox VE, A Type I Hypervisor. This system is used for a similar purposes of the VirtualBox clients, but to run more containers for different services rather than full VMs. Along side the containers is another Windows 11 VM serving as a client to use within AD DS, and for OSINT practices within a separate, clean environment.   
+
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
+While the ParrotOS client is more of an educational testing machine it is running a service for the lab: A Wazuh Security Information and Event Management (SIEM) dashboard 
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 
 <div align="center">
