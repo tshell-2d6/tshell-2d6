@@ -9,7 +9,7 @@
 </div>
 
 ## Who am I?
-Hello All, my name is Tristan, or tshell-2d6. Another name for me (my online persona) is L0k!. 
+Hello All, my name is Tristan, or tshell-2d6. Another name for me (my online persona) is *L0k!*. 
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
