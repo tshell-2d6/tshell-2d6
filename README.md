@@ -50,9 +50,9 @@ Pi-hole was actually the main reason I purchased a Raspberry Pi, and one of my v
 This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the internet.  
 </div>
 
-## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) 
-## [OSINT](https://github.com/tshell-2d6/OSINT-Labs) 
-## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
+## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
+## [OSINT](https://github.com/tshell-2d6/OSINT-Labs) *(In Progress)*
+## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs) *(In Progress)*
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
