@@ -1,4 +1,15 @@
-## Hi there 👋
+<div align="center">
+
+# Hi, I'm *tshell-2d6* 👋
+
+[![My Website](https://img.shields.io/badge/-My_Website-115C0B?style=for-the-badge&logo&logoColor=115C0B&labelColor=202020)](https://www.trishell.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=115C0B)](https://www.linkedin.com/in/tristanshelley/)
+[![Instagram](https://img.shields.io/badge/-Instagram-202020?style=for-the-badge&logo=instagram&logoColor=115C0B)](https://www.instagram.com/tshell_2d6/)
+
+</div>
+
+## Who am I?
+Hello All, my name is Tristan, or tshell-2d6. Another name for me (my online persona) is L0k!. 
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
