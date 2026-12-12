@@ -16,12 +16,14 @@ This is a catalog of projects for elements that are running, or will run, within
 Here are some of the labs I've been working on as of late: 
 <div align="center">
   
-# Lab Setups
+# Lab Configs
 
 </div>
 
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
-The lab is where everything happens. Where all the devices become intertwined with each other to become a set of networks. The layout of the lab is made up of a firewall behind Windows and Linux clients, with my entertainment center segmented on a different VLAN. This lab is what I call my digital playground. It's where experiments and tests can be performed, while also completing my routine office work. It's a safe place to break something, and learn how to fix it. All while being done within a controlled environment.
+The lab is where everything happens. Where all the devices become intertwined with each other to become a set of networks. The layout of the lab is made up of a firewall behind Windows and Linux clients, with my entertainment center segmented on a different VLAN. 
+
+This lab is what I call my digital playground. It's where experiments and tests can be performed, while also completing my routine office work. It's a safe place to break something, and learn how to fix it. All while being done within a controlled environment.
 
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
 While I have my main machines for everyday work, Virtual Machines (VMs) are a must to perform techniques and use tools within an isolated environment. Both the Windows and Parrot clients within the network have [VirtualBox](https://www.virtualbox.org/), a Type II Hypervisor, running with multiple VMs installed, where I can practice hacking, OSINT, and professional tools like those used within a corporate environment.
@@ -29,19 +31,23 @@ While I have my main machines for everyday work, Virtual Machines (VMs) are a mu
 Apart from VirtualBox, within the network is a laptop running ProxMox VE, A Type I Hypervisor. This system is used for a similar purposes of the VirtualBox clients, but to run more containers for different services rather than full VMs. Along side the containers is another Windows 11 VM serving as a client to use within AD DS, and for OSINT practices within a separate, clean environment.   
 
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
-While the ParrotOS client is more of an educational testing machine it is running a service for the lab: A Wazuh Security Information and Event Management (SIEM) dashboard, with a Suricata Intrusion Detection/Prevention System (IDS/IPS). This works with agents that are installed on my Windows and Raspberry Pi clients, and my Linux host. Wazuh allows me to see both network traffic and system traffic of what services are performed on all connected devices, and alert me if anything unusual occurs on one of the machines. SIEMs are a crucial part of cyber security as they allow admins to view, report, and document an incident or event when it happens, and explain the root cause of it all. While most cost $$$ to use, Wazuh is free and open-source.
+While the ParrotOS client is more of an educational testing machine it is running a service for the lab: A Wazuh Security Information and Event Management (SIEM) dashboard, with a Suricata Intrusion Detection/Prevention System (IDS/IPS). This works with agents that are installed on my Windows and Raspberry Pi clients, and my Linux host. 
+
+Wazuh allows me to see both network traffic and system traffic of what services are performed on all connected devices, and alert me if anything unusual occurs on one of the machines. SIEMs are a crucial part of cyber security as they allow admins to view, report, and document an incident or event when it happens, and explain the root cause of it all. While most cost $$$ to use, Wazuh is free and open-source.
 
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
+Pi-hole is a service you can use to replace your automatic DNS config. It's a self-hostable server that can block ads and whatever else you want it to. It's being hosted on my Raspberry Pi 5, and is configured as the DNS on all my devices. The best part is I can see how much is being blocked within the Pi-hole Graphical User Interface (GUI). This allows me to have more control over what I can access, and what I don't want to access on my devices within my network. 
 
+Pi-hole was actually the main reason I purchased a Raspberry Pi, and one of my very first projects I performed within the lab. Not to mention it didn't take long to prep and and deploy. Now, Pi-hole doesn't actually need a Raspberry Pi computer to use, but it does make things easier as we perform more projects.      
 <div align="center">
 
-# Experimental Labs
-
+# Educational Practice Labs
+This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the internet.  
 </div>
 
+## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
 ## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) and [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
-## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
