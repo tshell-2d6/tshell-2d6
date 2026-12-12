@@ -51,6 +51,7 @@ This is where the fun begins. Now that the lab is configured, we can do some fun
 </div>
 
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) 
+## [OSINT](https://github.com/tshell-2d6/OSINT-Labs) 
 ## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
 
 <!--
