@@ -16,8 +16,8 @@ This is a catalog of projects for elements that are running, or will run, within
 Here are some of the labs I've been working on as of late: 
 <div align="center">
   
-# Lab Configs
-
+# Lab Config
+In order to start the main lab, first came the setup and config of the hardware and software utilized within the lab.
 </div>
 
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
