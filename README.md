@@ -21,6 +21,24 @@ Here are some of the labs I've been working on as of late:
 </div>
 
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
+The lab is where everything happens. Where all the devices become intertwined with each other to become a set of networks. The lay is as follows: 
+
+```mermaid
+flowchart TD
+    I[Internet] --> M[Modem]
+    M --> R[Router]
+    R --> F[pfSense Firewall]
+    R --> S2[Switch 2 - VLAN 20]
+    S2 --> G[PS4, PS5, Nintendo Switch]
+    F --> S1[Switch 1 - VLAN 10]
+    S1 --> W[Windows 11]
+    S1 --> P[Proxmox VE Server]
+    S1 --> Pi[Raspberry Pi]
+    S1 --> Pa[Parrot OS]
+    
+```
+
+
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
