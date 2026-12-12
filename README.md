@@ -38,16 +38,20 @@ Wazuh allows me to see both network traffic and system traffic of what services 
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 Pi-hole is a service you can use to replace your automatic DNS config. It's a self-hostable server that can block ads and whatever else you want it to. It's being hosted on my Raspberry Pi 5, and is configured as the DNS on all my devices. The best part is I can see how much is being blocked within the Pi-hole Graphical User Interface (GUI). This allows me to have more control over what I can access, and what I don't want to access on my devices within my network. 
 
-Pi-hole was actually the main reason I purchased a Raspberry Pi, and one of my very first projects I performed within the lab. Not to mention it didn't take long to prep and and deploy. Now, Pi-hole doesn't actually need a Raspberry Pi computer to use, but it does make things easier as we perform more projects.      
+Pi-hole was actually the main reason I purchased a Raspberry Pi, and one of my very first projects I performed within the lab. Not to mention it didn't take long to prep and and deploy. Now, Pi-hole doesn't actually need a Raspberry Pi computer to use, but it does make things easier as we perform more projects.
+
+## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
+
+## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
+
 <div align="center">
 
 # Educational Practice Labs
 This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the internet.  
 </div>
 
-## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
-## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
-## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) and [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
+## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) 
+## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
 
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
