@@ -14,15 +14,27 @@ Hello All, my name is Tristan, or tshell-2d6. Another name for me (my online per
 This is a catalog of projects for elements that are running, or will run, within my lab. This includes documentation of how the tools were deployed, what machines they are running on, my thoughts on the project, and the lessons learned during the process of performing the project. This will also include experiments and tactics used in Penetration Testing and OSINT Investigations. 
 
 Here are some of the labs I've been working on as of late: 
+<div align="center">
+  
+# Lab Setups
+
+</div>
+
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
-
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
-
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
+## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 
+<div align="center">
 
+# Experimental Labs
+
+</div>
 
 ## <a name="-Website"></a>[Website](https://github.com/tshell-2d6/Website) *(In Progress)*
+## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) and [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
+## [Active-Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
+
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
