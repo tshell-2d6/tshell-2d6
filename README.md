@@ -46,11 +46,11 @@ While I have my main machines for everyday work, Virtual Machines (VMs) are a mu
 
 - Kali & Ubuntu Linux for Hacking
 - Tracelabs and CSI Linux for OSINT
-- Windows 11 clients for testing
+- Windows 11 client for testing (Only on ParrotOS client)
 - RHEL for education
 - Windows Server 2022 for AD DS
 
-Apart from VirtualBox is also a laptop running ProxMox VE, A Type II Hypervisor. This system is used for a similar purpose
+Apart from VirtualBox, within the network is a laptop running ProxMox VE, A Type I Hypervisor. This system is used for a similar purposes of the VirtualBox clients, but to run more containers for different services rather than full VMs. Along side the containers is another Windows 11 VM serving as a client to use within AD DS, and for OSINT practices within a separate, clean environment.   
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 
