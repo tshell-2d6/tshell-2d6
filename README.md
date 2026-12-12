@@ -42,6 +42,15 @@ VLAN 20
 
 This network is what I call my digital playground. It's where experiments can be performed, while also completing my routine office work. It's where I can be a businessman and a experimentalist.
 ## [Virtualization](https://github.com/tshell-2d6/Virtualization-lab) 
+While I have my main machines for everyday work, Virtual Machines (VMs) are a must to perform techniques and use tools within an isolated environment. Both the Windows and Parrot clients within the network have [VirtualBox](https://www.virtualbox.org/), a Type II Hypervisor, running with multiple VMs installed:
+
+- Kali & Ubuntu Linux for Hacking
+- Tracelabs and CSI Linux for OSINT
+- Windows 11 clients for testing
+- RHEL for education
+- Windows Server 2022 for AD DS
+
+Apart from VirtualBox is also a laptop running ProxMox VE, A Type II Hypervisor. This system is used for a similar purpose
 ## [SIEM Interface](https://github.com/tshell-2d6/wazuh-suricata-wiki)
 ## [Pi-hole Ad Blocker](https://github.com/tshell-2d6/pihole-dns-sinkhole)
 
@@ -51,7 +60,7 @@ This network is what I call my digital playground. It's where experiments can be
 
 </div>
 
-## <a name="-Website"></a>[Website](https://github.com/tshell-2d6/Website) *(In Progress)*
+## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) and [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs)
 ## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
 
