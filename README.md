@@ -45,7 +45,9 @@ Users, groups, devices, passwords, and more. A server that controls the whole ne
 
 While Windows Server is a paid application, there is a trial version available that is free for 6 months. Once registered, you have complete access to Windows Server where AD DS can be installed. 
 ## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
+Consider github as my portfolio where I can share some of the work I've done of the last year or 2. The website will be a place for use to connect and share thoughts with each other. Deployed using cloudflare pages and Hugo static theme. It's where I can also share a bit more about me outside of the tech space. For a long time my lab work has been hidden, and this where I can discuss any progress and thoughts along the way.
 
+The website will also be a blog where I post any thoughts I have on whatever I feel like. Most of the time it will be tech related, but there might be a few extras I throw in there just to change it up. As an already published blog author. I hope to build a community from this continue to grow my network within the field. 
 <div align="center">
 
 # Educational Practice Labs
@@ -68,7 +70,7 @@ This lab covers the tools and tactics used to become a bug bounty hunter, along 
 
 ## Thanks for Stopping by!
 
-If you have any questions or just want to reach out, DM on insta or send me an email at tshell2d6@pm.me
+If you have any questions or just want to reach out, DM on insta or send me an email at tristannshelley@gmail.com
 
 <!--**tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
