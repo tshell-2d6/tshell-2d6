@@ -40,8 +40,10 @@ Pi-hole is a service you can use to replace your automatic DNS config. It's a se
 
 Pi-hole was actually the main reason I purchased a Raspberry Pi, and one of my very first projects I performed within the lab. Not to mention it didn't take long to prep and and deploy. Now, Pi-hole doesn't actually need a Raspberry Pi computer to use, but it does make things easier as we perform more projects.
 
-## [Active Directory](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
+## [Active Directory Domain Services (AD DS)](https://github.com/tshell-2d6/Active-Directory-Domain-Services)
+Users, groups, devices, passwords, and more. A server that controls the whole network. Used mostly in enterprise environments to implement a form of environmental control over Windows domains. This lab describes the process of downloading and configuring users, devices and groups within AD DS on a Windows Server 2022 VM.
 
+While Windows Server is a paid application, there is a trial version available that is free for 6 months. Once registered, you have complete access to Windows Server where AD DS can be installed. 
 ## [Website](https://github.com/tshell-2d6/Website) *(In Progress)*
 
 <div align="center">
