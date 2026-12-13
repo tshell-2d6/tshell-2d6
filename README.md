@@ -61,7 +61,9 @@ Open-Source Intelligence (OSINT) can be seen as the legal way of doing a backgro
 
 Throughout all the labs, this one may seem as the most relatable with everyone. Like it or not, our information is out there online for anyone to see at any time. However, we don't really know how much is out there until we see it. This is the lab to find how much is out there, and tools to minimize it as much as possible.   
 ## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs) *(In Progress)*
+One of my newer labs. Bug Bounties are a unique element because they combine the tactics of OSINT and Hacking, but it differs in one aspect. While hacking is involved within the process, bug bounty hunting solely focuses on the finding of bugs within websites and application. It is all involved with the web development of an organization's product and assets. This lab follows the process of what is required to become a reputable bug bounty hunter.  
 
+This lab covers the tools and tactics used to become a bug bounty hunter, along with adding an element of web development as an add-on to the hacking lab. This is a lab that started as a theoretical idea, which has now become a reality. Though I'm still early in the process, it has become a big step forward on something that I though only was an idea.  
 <!--
 **tshell-2d6/tshell-2d6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
