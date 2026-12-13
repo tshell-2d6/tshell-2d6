@@ -53,6 +53,7 @@ This is where the fun begins. Now that the lab is configured, we can do some fun
 </div>
 
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
+This is the lab of breaking things and using the pieces, ethically, of course. Based on real techniques described in Daniel G. Graham's book, 
 ## [OSINT](https://github.com/tshell-2d6/OSINT-Labs) *(In Progress)*
 ## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs) *(In Progress)*
 
