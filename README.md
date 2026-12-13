@@ -53,8 +53,13 @@ This is where the fun begins. Now that the lab is configured, we can do some fun
 </div>
 
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
-This is the lab of breaking things and using the pieces, ethically, of course. Based on real techniques described in Daniel G. Graham's book, 
+This is the lab of breaking things and using the pieces, ethically, of course. Based on techniques described in Daniel G. Graham's [Ethical Hacking](https://a.co/d/07i43u6H) book, this is where I get play around within my VMs to hack a vulnerable server, and learn what tools to hack a server, and how to defend against them. 
+
+All forms of hacking from Man-in-the-Middle attacks with ARPSpoof, to password cracking with Cewl. It covers a variety of attack methods and strategies to learn not only what hacking is, but how it can be performed. This for me is the most fun part of all my labs, as I get to experience the affect on 1 VM that came from another VM. 
 ## [OSINT](https://github.com/tshell-2d6/OSINT-Labs) *(In Progress)*
+Open-Source Intelligence (OSINT) can be seen as the legal way of doing a background check on someone. This is the lab where we discover tools and techniques (both on a VM and on the web)of how we can find specific information on a person that is open to the public for all to see at any given time. 
+
+Throughout all the labs, this one may seem as the most relatable with everyone. Like it or not, our information is out there online for anyone to see at any time. However, we don't really know how much is out there until we see it. This is the lab to find how much is out there, and tools to minimize it as much as possible.   
 ## [Bug Bounties](https://github.com/tshell-2d6/Bug-Bounties-and-CTFs) *(In Progress)*
 
 <!--
