@@ -10,15 +10,15 @@
 </div>
 
 ## Who am I?
-Hello All, my name is Tristan, or tshell-2d6. Another name for me (my online persona) is *L0k!*. I'm a tech enthusiast and IT nerd. While I currently work in the Cust. Serv. Space, I am working towards a change and an opportunity to work in IT, with cyber as the ultimate goal. While I don't have a lot of professional experience, I do projects within my home lab for the purpose of learning, and gaining hands-on experience while performing common IT tasks.      
+Hello All, my name is Tristan, or tshell-2d6. I'm a tech hobbyist, an IT nerd, a dnd nerd, and not too bad of a cook. While I currently work in the Cust. Serv. Space, I am working towards a change and an opportunity to work in IT, with cyber as the ultimate goal. While I don't have a lot of professional experience, I have performed a few projects within my home lab for the purpose of learning, and gaining hands-on experience while performing common IT tasks, wtih many other labs currently in progress.      
 
-This is a catalog of projects for elements that are running, or will run, within my lab. This includes documentation of how the tools were deployed, what machines they are running on, my thoughts on the project, and the lessons learned during the process of performing the project. This will also include experiments and tactics used in Penetration Testing and OSINT Investigations. 
+This is a catalog of projects for elements that are running, or will run, within my lab. This includes documentation of how the tools were deployed, what machines they are running on, the lessons I learned during the process of performing the project, and my thoughts on the project overall. This will also include experiments and tactics used in Penetration Testing and OSINT Investigations. 
 
 Here are some of the labs I've been working on as of late: 
 <div align="center">
   
 # Lab Config
-In order to start the main lab, first came the setup and config of the hardware and software utilized within the lab.
+In order to start the main lab, first came the setup and configuration of the hardware, software, and extra tools to be utilized within the lab.
 </div>
 
 ## [Homelab](https://github.com/tshell-2d6/Homelab-setup)
