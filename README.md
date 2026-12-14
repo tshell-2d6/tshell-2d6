@@ -5,7 +5,7 @@
 [![My Website](https://img.shields.io/badge/-My_Website-115C0B?style=for-the-badge&logo&logoColor=115C0B&labelColor=202020)](https://www.trishell.com/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=115C0B)](https://www.linkedin.com/in/tristanshelley/)
 [![Instagram](https://img.shields.io/badge/-Instagram-202020?style=for-the-badge&logo=instagram&logoColor=115C0B)](https://www.instagram.com/tshell_2d6/)
-[![TikTok](https://img.shields.io/badge/-TikTok-D040DE?style=for-the-badge&logo=tiktok&logoColor=115C0B)](https://tiktok.com/@tshell_2d6) 
+[![TikTok](https://img.shields.io/badge/-TikTok-8074C2?style=for-the-badge&logo=tiktok&logoColor=0A0A0A)](https://tiktok.com/@tshell_2d6) 
 * Note: My website is not up yet but will be soon please see the [Website](https://github.com/tshell-2d6/Website) project for any updates on the status.
 </div>
 
