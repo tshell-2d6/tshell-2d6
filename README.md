@@ -2,12 +2,12 @@
 
 # Hi, I'm *tshell-2d6* 👋
 
-[![My Website](https://img.shields.io/badge/-My_Website-115C0B?style=for-the-badge&logo&logoColor=115C0B&labelColor=202020)](https://www.trishell.com/)
+[![My Website](https://img.shields.io/badge/-My_Website_(coming_soon)-115C0B?style=for-the-badge&logo&logoColor=115C0B&labelColor=202020)](https://www.trishell.com/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=115C0B)](https://www.linkedin.com/in/tristanshelley/)
 [![Instagram](https://img.shields.io/badge/-Instagram-D620C0?style=for-the-badge&logoColor=202020)](https://www.instagram.com/tshell_2d6/)
 [![TikTok](https://img.shields.io/badge/-TikTok-4c4999?style=for-the-badge&logoColor=0A0A0A)](https://tiktok.com/@tshell_2d6) 
-[!["Discord](https://img.shields.io/badge/-Discord-8074C2?style=for-the-badge&logoColor=0A0A0A)](https://discord.com/@Tshell_2d6)
-* Discord and website coming soon. Please see the [Website](https://github.com/tshell-2d6/Website) repo for any updates on the status.
+[!["Discord](https://img.shields.io/badge/-Discord_(coming_soon)-8074C2?style=for-the-badge&logoColor=0A0A0A)](https://discord.com/@Tshell_2d6)
+* Please see the [Website](https://github.com/tshell-2d6/Website) repo for any updates on the status.
 </div>
 
 ## Who am I?
