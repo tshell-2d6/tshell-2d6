@@ -56,7 +56,7 @@ The website will also be a blog where I post any thoughts I have on whatever I f
 This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the tools within the lab.  
 </div>
 
-## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
+## [Ethical Hacking](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
 This is the lab of breaking things and using the pieces, ethically, of course. Based on techniques described in Daniel G. Graham's [Ethical Hacking](https://a.co/d/07i43u6H) book, this is where I get play around within my VMs to hack a vulnerable server, and learn what tools to hack a server, and how to defend against them. 
 
 All forms of hacking from Man-in-the-Middle attacks with ARPSpoof, to password cracking with Cewl. It covers a variety of attack methods and strategies to learn not only what hacking is, but how it can be performed. This for me is the most fun part of all my labs, as I get to experience the affect on 1 VM that came from another VM. 
