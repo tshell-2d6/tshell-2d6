@@ -52,8 +52,8 @@ Consider github as my portfolio where I can share some of the work I've done of 
 The website will also be a blog where I post any thoughts I have on whatever I feel like. Most of the time it will be tech related, but there might be a few extras I throw in there just to change it up. As an already published blog author. I hope to build a community from this continue to grow my network within the field. 
 <div align="center">
 
-# Educational Practice Labs
-This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the internet.  
+# Hacking Labs
+This is where the fun begins. Now that the lab is configured, we can do some fun practices and experiments and learn how to take full advantage of the tools within the lab.  
 </div>
 
 ## [Hacking labs](https://github.com/tshell-2d6/Hacking-lab) *(In Progress)*
