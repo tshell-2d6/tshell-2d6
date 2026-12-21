@@ -71,4 +71,4 @@ This lab covers the tools and tactics used to become a bug bounty hunter, along 
 
 ## Thanks for Stopping by!
 
-If you have any questions or just want to reach out, DM on insta, tiktok, or request to follow me on Discord @Tshell_2d6. 
+If you have any questions or just want to reach out to me by email: tshell2d6@pm.me, or DM me on IG or TikTok. Thanks again and best of luck on your tech journey :) 
