@@ -15,11 +15,6 @@ Hello All, my name is Tristan, or tshell-2d6. I'm a tech hobbyist, an IT nerd, a
 This is a catalog of projects for elements that are running, or will run, within my lab. This includes documentation of how the tools were deployed, what machines they are running on, the lessons I learned during the process of performing the project, and my thoughts on the project overall. This will also include experiments and tactics used in Penetration Testing and OSINT Investigations. 
 
 Here are some of the labs I've been working on as of late: 
-<div align="center">
-  
-# Lab Configuration
-In order to start the projects I've had in mind, I first have to setup and configure all of the hardware, software, and extra tools that will be utilized.
-</div>
 
 ---
 | Lab | Summary |
